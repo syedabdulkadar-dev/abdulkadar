@@ -41,9 +41,9 @@
 ---
 
 ## 📫 Contact Me
-- 📧 Email: 311824104027@msajce-edu.in  
-- 💼 LinkedIn: (unga linkedin link)  
-- 🌐 GitHub: https://github.com/yourusername  
+- 📧 Email: syedabdulkadar8@gmail.com 
+- 💼 linkedin link-
+- 🌐 GitHub: https://github.com/abdulkadar77 
 
 ---
 
